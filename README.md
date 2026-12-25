@@ -1,6 +1,12 @@
 # model-pencemaran-sungai
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Lingkungan%20%26%20Sampah-14B8A6?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Pemodelan kualitas air sungai: solusi analitik Streeter-Phelps, integrasi numerik ODE BOD-DO dengan sumber pencemar titik, dan profil longitudinal.
+
+![Preview model-pencemaran-sungai](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -37,3 +43,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
