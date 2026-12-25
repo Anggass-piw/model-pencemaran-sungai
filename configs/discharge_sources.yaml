@@ -1,0 +1,25 @@
+# Konfigurasi sungai dan sumber pencemar
+river:
+  name: Sungai Cikapundung (contoh)
+  flow_m3s: 35.0
+  velocity_mps: 0.55
+  temperature_c: 27.0
+  k1_20: 0.25
+  k2_20: 0.55
+  do_sat: 8.1
+upstream:
+  bod_mg_l: 5.5
+  do_mg_l: 7.2
+sources:
+  - name: Outlet Domestik
+    km: 10.0
+    bod_mg_l: 110.0
+    flow_m3s: 1.2
+  - name: Outlet Industri
+    km: 24.0
+    bod_mg_l: 180.0
+    flow_m3s: 0.8
+  - name: Peternakan
+    km: 33.0
+    bod_mg_l: 90.0
+    flow_m3s: 0.6
